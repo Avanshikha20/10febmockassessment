@@ -1,0 +1,1 @@
+C:\Users\singh\Downloads\assesmentquestionboilerplate\UniverSity Course Registration System\UniverSity Course Registration System\UniverSity Course Registration System\obj\Debug\net8.0\UniverSity Course Registration System.GeneratedMSBuildEditorConfig.editorconfig
